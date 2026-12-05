@@ -1,0 +1,44 @@
+{
+  "apiVersion": "kustomize.config.k8s.io/v1beta1",
+  "kind": "Kustomization",
+  "resources": [
+    "application.yaml"
+  ],
+  "images": [
+    {
+      "name": "docker.io/library/rent-lab7-auth",
+      "newName": "ghcr.io/egorr-gubanov/rent-auth",
+      "newTag": "afa65d6304af132a3db28de95b5519979710fa8b"
+    },
+    {
+      "name": "docker.io/library/rent-lab7-catalog",
+      "newName": "ghcr.io/egorr-gubanov/rent-catalog",
+      "newTag": "afa65d6304af132a3db28de95b5519979710fa8b"
+    },
+    {
+      "name": "docker.io/library/rent-lab7-deals",
+      "newName": "ghcr.io/egorr-gubanov/rent-deals",
+      "newTag": "afa65d6304af132a3db28de95b5519979710fa8b"
+    },
+    {
+      "name": "docker.io/library/rent-lab7-messaging",
+      "newName": "ghcr.io/egorr-gubanov/rent-messaging",
+      "newTag": "afa65d6304af132a3db28de95b5519979710fa8b"
+    },
+    {
+      "name": "docker.io/library/rent-lab7-gateway",
+      "newName": "ghcr.io/egorr-gubanov/rent-gateway",
+      "newTag": "afa65d6304af132a3db28de95b5519979710fa8b"
+    }
+  ],
+  "patches": [
+    {
+      "target": {
+        "kind": "Deployment",
+        "name": "gateway",
+        "namespace": "rent"
+      },
+      "patch": "[{\"op\": \"add\", \"path\": \"/spec/template/spec/containers/0/env/-\", \"value\": {\"name\": \"RENT_RELEASE\", \"value\": \"afa65d6304af132a3db28de95b5519979710fa8b\"}}]"
+    }
+  ]
+}
