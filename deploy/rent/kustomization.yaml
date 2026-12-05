@@ -8,27 +8,27 @@
     {
       "name": "docker.io/library/rent-lab7-auth",
       "newName": "ghcr.io/egorr-gubanov/rent-auth",
-      "newTag": "4005c6c753cba168f2664daf89a71df0f4d901c5"
+      "newTag": "921525a3d4b51d7cdf682ad8640ac5b76e9001e6"
     },
     {
       "name": "docker.io/library/rent-lab7-catalog",
       "newName": "ghcr.io/egorr-gubanov/rent-catalog",
-      "newTag": "4005c6c753cba168f2664daf89a71df0f4d901c5"
+      "newTag": "921525a3d4b51d7cdf682ad8640ac5b76e9001e6"
     },
     {
       "name": "docker.io/library/rent-lab7-deals",
       "newName": "ghcr.io/egorr-gubanov/rent-deals",
-      "newTag": "4005c6c753cba168f2664daf89a71df0f4d901c5"
+      "newTag": "921525a3d4b51d7cdf682ad8640ac5b76e9001e6"
     },
     {
       "name": "docker.io/library/rent-lab7-messaging",
       "newName": "ghcr.io/egorr-gubanov/rent-messaging",
-      "newTag": "4005c6c753cba168f2664daf89a71df0f4d901c5"
+      "newTag": "921525a3d4b51d7cdf682ad8640ac5b76e9001e6"
     },
     {
       "name": "docker.io/library/rent-lab7-gateway",
       "newName": "ghcr.io/egorr-gubanov/rent-gateway",
-      "newTag": "4005c6c753cba168f2664daf89a71df0f4d901c5"
+      "newTag": "921525a3d4b51d7cdf682ad8640ac5b76e9001e6"
     }
   ],
   "patches": [
@@ -45,7 +45,7 @@
         "name": "gateway",
         "namespace": "rent"
       },
-      "patch": "[{\"op\": \"add\", \"path\": \"/spec/template/spec/containers/0/env/-\", \"value\": {\"name\": \"RENT_RELEASE\", \"value\": \"4005c6c753cba168f2664daf89a71df0f4d901c5\"}}]"
+      "patch": "[{\"op\": \"add\", \"path\": \"/spec/template/spec/containers/0/env/-\", \"value\": {\"name\": \"RENT_RELEASE\", \"value\": \"921525a3d4b51d7cdf682ad8640ac5b76e9001e6\"}}]"
     }
   ]
 }
